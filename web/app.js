@@ -19,10 +19,10 @@
       note: "The Dow fell 36% from its August 1987 high, most of it on Black Monday, 19 October. It was back above that high two years later." },
     { key: "sp2008", after: "the S&P 500 after 2008", name: "S&P 500, 2008 crisis", fall: 56.8, high: "Oct 2007", low: "Mar 2009", back: "Mar 2013",
       note: "The S&P 500 fell 57% from October 2007 to 9 March 2009. Halfway down, in October 2008, Warren Buffett wrote in the New York Times that he was buying American stocks: “be fearful when others are greedy, and be greedy when others are fearful.”" },
-    { key: "bitcoin", after: "Bitcoin after its 2021 peak", name: "Bitcoin, 2021–22", fall: 76.6, high: "Nov 2021", low: "Nov 2022", back: "Mar 2024",
+    { key: "bitcoin", after: "Bitcoin after its 2021 peak", name: "Bitcoin, 2021–22", fall: 77, about: true, high: "Nov 2021", low: "Nov 2022", back: "Mar 2024",
       note: "Bitcoin fell about 77% from November 2021 to November 2022, the month the FTX exchange collapsed. It passed its old high in March 2024." },
     { key: "nasdaq", after: "the Nasdaq after the dot-com crash", name: "Nasdaq, dot-com bubble", fall: 77.9, high: "Mar 2000", low: "Oct 2002", back: "Apr 2015",
-      note: "The Nasdaq peaked at 5,048 on 10 March 2000, fell 78% by October 2002, and didn\u2019t close above that high again until April 2015. Pets.com, sock puppet and all, was wound up nine months after its February 2000 listing." },
+      note: "The Nasdaq peaked at 5,048 on 10 March 2000, fell 78% by October 2002, and didn\u2019t close above that high again until April 2015. Pets.com, sock puppet and all, announced it was shutting down in November 2000, nine months after it listed." },
     { key: "nikkei", after: "Japan\u2019s Nikkei after its 1989 bubble", name: "Nikkei 225, Japan’s bubble", fall: 81.9, high: "Dec 1989", low: "Mar 2009", back: "Feb 2024",
       note: "Japan’s Nikkei 225 closed at 38,915 on the last trading day of 1989. It took until February 2024, more than 34 years, to close above it." },
     { key: "dow1929", after: "the Dow after 1929", name: "Dow Jones, the 1929 crash", fall: 89.2, high: "Sep 1929", low: "Jul 1932", back: "Nov 1954",
@@ -62,9 +62,9 @@
     });
     if (near) out.push({ key: near.key, at: "fall", html: near.note });
     if (Math.abs(fall - 22.6) <= 0.5) out.push({ key: "blackmonday", at: "fall",
-      html: "On Black Monday, 19 October 1987, the Dow Jones fell 22.6% in a single day. It is still its worst day ever." });
+      html: "On Black Monday, 19 October 1987, the Dow Jones fell 22.6% in a single day. It is still the biggest one-day percentage fall in its history." });
     if (Math.abs(fall - 50) <= 0.5) out.push({ key: "munger", at: "fall",
-      html: "Charlie Munger said that if you can’t take a 50% fall in your shares “with equanimity” two or three times a century, you’re not fit to own them. Berkshire Hathaway itself has fallen by about half or more three times: in 1973–75, 1998–2000 and 2008–09." });
+      html: "Charlie Munger said that if you can’t take a 50% fall in your shares “with equanimity” two or three times a century, you’re not fit to own them. Berkshire Hathaway itself has fallen by about half or more three times: in 1973–75, 1998–2000 and 2008–09, as Warren Buffett listed in his 2017 letter." });
     if (fall === 0) out.push({ key: "rule1", at: "fall",
       html: "Rule No. 1, kept. Warren Buffett would approve." });
     if (v.r >= 20) out.push({ key: "greenspan", at: "return",
