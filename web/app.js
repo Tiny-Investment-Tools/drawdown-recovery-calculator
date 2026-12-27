@@ -43,7 +43,7 @@
   var WORDS = [
     { key: "tulip", re: /tulip/, say: "Tulip bulbs aren’t accepted here. (Holland, February 1637.) Type a number instead." },
     { key: "gme", re: /^(gme|gamestop|diamond ?hands|apes?)$/, say: "Diamond hands can’t help this box. It only holds numbers." },
-    { key: "jamie", re: /jpm|jpmorgan|dimon|jamie/, say: "Jamie? If that’s really you, there’s a job application on the <a href=\"../../index.html\">home page</a>. Otherwise, a number please." },
+    { key: "jamie", re: /jpm|jpmorgan|dimon|jamie/, say: "Jamie? If that’s really you, lovely fortress balance sheet. This box only needs a number, though." },
     { key: "buffett", re: /buffett|berkshire|warren|omaha/, say: "Rule No. 1 still applies. Type a number." },
     { key: "btc", re: /^(btc|bitcoin|hodl|satoshi|crypto)$/, say: "Number go up. But first, type one." },
     { key: "stonks", re: /stonk/, say: "Stonks only go up, apparently. Type a number." },
@@ -493,7 +493,7 @@
     if (!n) return;
     el.hidden = false;
     el.textContent = n >= TOTAL_NOTES
-      ? "You found all " + TOTAL_NOTES + " footnotes. JPMorgan should probably hire you instead."
+      ? "You found all " + TOTAL_NOTES + " footnotes. JPMorgan should probably hire you."
       : "Footnotes found: " + n + " of " + TOTAL_NOTES + ".";
   }
 

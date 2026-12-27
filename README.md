@@ -1,6 +1,6 @@
 # Drawdown Recovery Calculator
 
-Day 6 of [Tiny Investment Tools](https://tinyinvestmenttools.xyz/). Put in what
+Part of [Tiny Investment Tools](https://tinyinvestmenttools.xyz/). Put in what
 an investment was worth at its high and what it's worth now, and see the gain
 you need to get back to even and how long it might take.
 
